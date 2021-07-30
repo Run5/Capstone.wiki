@@ -8,9 +8,8 @@
 | location       | STRING    |                       |
 | party_size     | INTEGER   |                       |
 | character      | STRING    |                       |
-time
-silver/hr
-
+| time           | TIME      | NOT NULL              |
+| hourly_silver  | INTEGER   | NOT NULL              |
 | created_at     | DATETIME  | NOT NULL              |
 | updated_at     | DATETIME  | NOT NULL              |
 
