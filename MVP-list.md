@@ -7,14 +7,11 @@
 * Users can view a profile page with their characters.
 
 ### Data forms
-A guest or logged-in user should be able to fill out a form that allows them to track their data, while logged-in users will be able to edit and delete their postings, guests will only be able to post.
+A logged-in user should be able to fill out a form that allows them to track their data, while logged-in users will be able to edit and delete their postings, guests will only be able to view.
 * User (int: user_id)
-* Description (string)
 * Location (string)
 * Time Spent
-* Party members (int, can be null)
-* Buffs (int)
-* Guests only: character details
+* Money Earned
 
 ### Character Creation
 A logged-in user can view a profile page and create, edit, and remove characters that can then be selected when filling out form data for the above feature.
